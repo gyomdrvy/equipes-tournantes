@@ -4,3 +4,4 @@ self.addEventListener('install',e=>e.waitUntil(Promise.resolve()));self.addEvent
 // Version 13
 // Version 14
 // Version 15
+// Version 16
